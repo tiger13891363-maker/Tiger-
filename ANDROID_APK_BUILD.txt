@@ -1,0 +1,1 @@
+TIGER WRIST HQ Android APK build is configured with Capacitor and GitHub Actions. The installable APK is produced as a workflow artifact after a successful build.
